@@ -27,3 +27,4 @@ if __name__ == '__main__':
 
     #二代战机
     object_play(myadvherofighter,myenemyfighter)
+
